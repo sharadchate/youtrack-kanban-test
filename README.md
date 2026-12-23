@@ -1,1 +1,1 @@
-# Testing YouTrack and GitHub integration.
+# Testing YouTrack and GitHub integration
