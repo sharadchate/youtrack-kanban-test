@@ -1,1 +1,1 @@
-# youtrack-kanban-test
+# Testing YouTrack and GitHub integration.
